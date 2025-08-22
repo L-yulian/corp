@@ -8,6 +8,6 @@ export const metadata: Metadata = {
 
 export default function Performance() {
   return (
-   <Hero imgUrl={homeSrc} altTxt="Performance" context="Performance ...." />
+   <Hero imgUrl={homeSrc} altTxt="Performance" context="We serve high performance application." />
   );
 }

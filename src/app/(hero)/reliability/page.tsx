@@ -8,6 +8,6 @@ export const metadata: Metadata = {
 };
 export default function Reliability() {
   return (
-   <Hero imgUrl={homeSrc} altTxt="Reliability" context="Reliability ..." />
+   <Hero imgUrl={homeSrc} altTxt="Reliability" context="Super high reliability hosting." />
   );
 }

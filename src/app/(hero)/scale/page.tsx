@@ -7,6 +7,6 @@ export const metadata: Metadata = {
 };
 export default function Scale() {
   return (
-   <Hero imgUrl={homeSrc} altTxt="Scale" context="Scale ..." />
+   <Hero imgUrl={homeSrc} altTxt="Scale" context="Scale your app to infinity." />
   );
 }
